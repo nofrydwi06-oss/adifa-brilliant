@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Utama untuk Pencarian Google di Pekanbaru -->
+  <title>Adifa Brilliant - Bimbel & Les Privat SD SMP SMA Pekanbaru</title>
+  <meta name="description" content="Adifa Brilliant adalah layanan bimbel dan les privat eksklusif guru datang ke rumah untuk jenjang Calistung, SD, SMP, dan SMA di Pekanbaru." />
+  <meta name="keywords" content="bimbel privat pekanbaru, les privat pekanbaru, guru les ke rumah pekanbaru, adifa brilliant, les privat sd smp sma pekanbaru" />
+  <meta name="author" content="Adifa Brilliant" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph untuk Tampilan Share WhatsApp & Instagram -->
+  <meta property="og:title" content="Adifa Brilliant - Bimbel Privat Pekanbaru" />
+  <meta property="og:description" content="Pendampingan belajar privat SD, SMP, dan SMA eksklusif di Pekanbaru. Tentor pilihan langsung ke rumah." />
+  <meta property="og:type" content="website" />
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Adifa Brilliant",
+    "alternateName": "Adifa Brilliant Bimbel Privat Pekanbaru",
+    "description": "Layanan bimbingan belajar dan les privat ke rumah untuk jenjang SD, SMP, dan SMA di wilayah Pekanbaru.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pekanbaru",
+      "addressRegion": "Riau",
+      "addressCountry": "ID"
+    },
+    "telephone": "+6282286370741",
+    "areaServed": "Pekanbaru"
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            emeraldDeep: '#061C12',
+            emeraldRich: '#0D3322',
+            emeraldMid: '#174A33',
+            sageSoft: '#DCEAE2',
+            ivory: '#FAF8F3',
+            goldPrime: '#C89D3C',
+            goldShimmer: '#E6C675',
+            goldBronze: '#9B7421'
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'shimmer': 'shimmer 3s linear infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '200% center' },
+              '100%': { backgroundPosition: '-200% center' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Tekstur dan Pola Halus Modern Bernuansa Cerah (Sage & Ivory) */
+    .bg-hero-bright {
+      background-color: #F4F8F5;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(168, 204, 184, 0.55) 0px, transparent 52%),
+        radial-gradient(at 100% 15%, rgba(230, 198, 117, 0.25) 0px, transparent 48%),
+        radial-gradient(at 60% 95%, rgba(220, 234, 226, 0.75) 0px, transparent 55%),
+        linear-gradient(135deg, #DCEAE2 0%, #FAF8F3 55%, #EFF5F1 100%);
+    }
+    .bg-mesh-luxury {
+      background-color: #0D3322;
+      background-image: 
+        radial-gradient(at 15% 15%, rgba(23, 74, 51, 0.85) 0px, transparent 55%),
+        radial-gradient(at 85% 20%, rgba(200, 157, 60, 0.22) 0px, transparent 50%),
+        radial-gradient(at 50% 85%, rgba(6, 28, 18, 0.9) 0px, transparent 60%);
+    }
+    .bg-grid-pattern {
+      background-size: 44px 44px;
+      background-image: 
+        linear-gradient(to right, rgba(23, 74, 51, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(23, 74, 51, 0.045) 1px, transparent 1px);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(120deg, #9B7421 0%, #C89D3C 45%, #825E14 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-card-portal {
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.92) 0%, rgba(244, 248, 245, 0.86) 100%);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(200, 157, 60, 0.35);
+      box-shadow: 0 25px 50px -12px rgba(13, 51, 34, 0.14), 0 4px 16px rgba(200, 157, 60, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-ivory text-slate-800 font-sans antialiased selection:bg-goldPrime selection:text-emeraldDeep">
+
+  <!-- Floating Modern Pill Navbar (Hijau Tua Elegan) -->
+  <header class="fixed top-4 inset-x-0 z-50 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto rounded-2xl bg-emeraldDeep/95 backdrop-blur-xl border border-goldShimmer/25 px-4 sm:px-6 h-16 flex items-center justify-between shadow-xl shadow-emeraldDeep/20">
+      
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emeraldMid to-emeraldRich border border-goldPrime/55 flex items-center justify-center p-2 shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Ikon Logo Buku & Tunas -->
+          <svg viewBox="0 0 100 80" class="w-full h-full fill-ivory" aria-hidden="true">
+            <path d="M8 14 C25 14, 42 18, 50 26 C58 18, 75 14, 92 14 L98 54 C78 54, 62 58, 53 65 C51 54, 51 44, 52 38 C62 38, 70 31, 72 21 C61 21, 53 26, 50 35 C47 26, 39 21, 28 21 C30 31, 38 38, 48 38 C49 44, 49 54, 47 65 C38 58, 22 54, 2 54 Z" />
+            <path d="M2 60 C22 60, 38 64, 50 72 C62 64, 78 60, 98 60 L98 66 C78 66, 62 70, 50 78 C38 70, 22 66, 2 66 Z" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-sm sm:text-base font-extrabold tracking-wider text-ivory leading-none">
+            ADIFA BRILLIANT
+          </span>
+          <span class="block text-[10px] font-bold tracking-[0.18em] text-goldShimmer uppercase mt-1">
+            Bimbel Privat Pekanbaru
+          </span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-xs font-bold tracking-wide uppercase text-ivory/85">
+        <a href="#program" class="hover:text-goldShimmer transition-colors">Program</a>
+        <a href="#keunggulan" class="hover:text-goldShimmer transition-colors">Metode</a>
+        <a href="#kontak" class="hover:text-goldShimmer transition-colors">Konsultasi</a>
+      </nav>
+
+      <!-- Tombol Akses Cepat -->
+      <a href="login.html"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-goldPrime to-goldShimmer hover:brightness-105 text-emeraldDeep font-extrabold text-xs sm:text-sm shadow-md shadow-black/20 transition-all">
+        <span>Masuk Portal</span>
+        <svg class="w-3.5 h-3.5 text-emeraldDeep" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: Cerah Sage & Ivory (Senada dengan Background Logo) -->
+    <section class="relative bg-hero-bright bg-grid-pattern text-emeraldDeep pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden border-b border-emeraldMid/10">
+      <!-- Garis Geometris Halus Seperti Background Logo -->
+      <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-35" viewBox="0 0 1440 800" fill="none" preserveAspectRatio="none">
+        <line x1="-100" y1="120" x2="480" y2="-50" stroke="#8FB39E" stroke-width="1" />
+        <line x1="120" y1="-50" x2="-40" y2="420" stroke="#8FB39E" stroke-width="1" />
+        <line x1="1120" y1="-40" x2="1520" y2="280" stroke="#C89D3C" stroke-width="1" stroke-opacity="0.45" />
+        <line x1="1480" y1="40" x2="1180" y2="460" stroke="#8FB39E" stroke-width="1" />
+      </svg>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Left Column: Editorial Headline & CTA -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/80 border border-goldPrime/35 shadow-sm text-emeraldRich text-xs font-bold tracking-wide mb-6">
+              <span class="w-2 h-2 rounded-full bg-goldPrime animate-pulse"></span>
+              <span>Pendampingan Privat Eksklusif • Pekanbaru</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.12] text-emeraldDeep">
+              Belajar Lebih Fokus, <br class="hidden sm:inline" />
+              <span class="gold-gradient-text animate-shimmer">Prestasi Lebih Gemilang.</span>
+            </h1>
+
+            <p class="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0 font-normal">
+              Hadirkan tentor terbaik langsung ke rumah Anda. <strong class="text-emeraldDeep font-bold">Adifa Brilliant</strong> memadukan pendekatan personal 1-on-1 untuk siswa <span class="text-emeraldMid font-semibold">SD, SMP & SMA</span> di Pekanbaru dengan sistem laporan digital yang transparan.
+            </p>
+
+            <!-- Modern CTA Group -->
+            <div class="mt-9 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="https://wa.me/6282286370741?text=Halo%20Admin%20Adifa%20Brilliant%2C%20saya%20ingin%20konsultasi%20program%20les%20privat%20di%20Pekanbaru."
+                 target="_blank" rel="noopener noreferrer"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-emeraldDeep hover:bg-emeraldRich text-ivory font-bold text-sm sm:text-base shadow-xl shadow-emeraldDeep/20 transition-all duration-300">
+                <span>Konsultasi & Daftar Les</span>
+                <svg class="w-4 h-4 text-goldShimmer" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+
+              <a href="#program"
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/85 hover:bg-white text-emeraldDeep border border-emeraldMid/20 font-bold text-sm sm:text-base shadow-sm transition-all">
+                <span>Lihat Program Belajar</span>
+              </a>
+            </div>
+
+            <!-- Trust Metrics Strip -->
+            <div class="mt-10 pt-7 border-t border-emeraldMid/15 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+              <div>
+                <p class="text-xl sm:text-2xl font-extrabold text-emeraldDeep">1-on-1</p>
+                <p class="text-xs text-slate-500 font-medium mt-0.5">Fokus Personal</p>
+              </div>
+              <div class="border-l border-emeraldMid/15 pl-4">
+                <p class="text-xl sm:text-2xl font-extrabold text-goldBronze">SD–SMA</p>
+                <p class="text-xs text-slate-500 font-medium mt-0.5">Semua Mapel</p>
+              </div>
+              <div class="border-l border-emeraldMid/15 pl-4">
+                <p class="text-xl sm:text-2xl font-extrabold text-emeraldDeep">100%</p>
+                <p class="text-xs text-slate-500 font-medium mt-0.5">Rekap Digital</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Floating Light Glass Portal Card -->
+          <div class="lg:col-span-5">
+            <div class="glass-card-portal rounded-3xl p-7 sm:p-9 relative animate-float">
+              <!-- Decorative Top Gold Accent -->
+              <div class="absolute -top-px inset-x-10 h-[3px] rounded-full bg-gradient-to-r from-transparent via-goldPrime to-transparent"></div>
+
+              <div class="flex items-center justify-between mb-6">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-goldBronze">Digital Ecosystem</span>
+                  <h2 class="text-xl sm:text-2xl font-extrabold text-emeraldDeep mt-1">Akses Portal Akademik</h2>
+                </div>
+                <div class="w-11 h-11 rounded-2xl bg-sageSoft/80 border border-emeraldMid/15 flex items-center justify-center text-emeraldDeep">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+                  </svg>
+                </div>
+              </div>
+
+              <p class="text-xs sm:text-sm text-slate-600 mb-6 leading-relaxed">
+                Pantau presensi pertemuan, materi ajar, dan riwayat pembayaran les privat secara transparan dan real-time.
+              </p>
+
+              <div class="space-y-3.5">
+                <!-- Portal Orang Tua / Siswa -->
+                <a href="login.html?role=ortu" class="flex items-center justify-between p-4 rounded-2xl bg-white hover:bg-sageSoft/45 border border-emeraldMid/15 hover:border-goldPrime shadow-sm transition-all duration-300 group">
+                  <div class="flex items-center gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldShimmer flex items-center justify-center shrink-0 shadow-sm">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="text-sm sm:text-base font-extrabold text-emeraldDeep group-hover:text-emeraldMid transition-colors">Portal Orang Tua / Siswa</p>
+                      <p class="text-xs text-slate-500 mt-0.5">Cek jadwal belajar & kuitansi digital</p>
+                    </div>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-sageSoft/70 group-hover:bg-emeraldDeep group-hover:text-goldShimmer flex items-center justify-center text-emeraldDeep transition-all">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                  </div>
+                </a>
+
+                <!-- Portal Tentor Pengajar -->
+                <a href="login.html?role=tentor" class="flex items-center justify-between p-4 rounded-2xl bg-white hover:bg-sageSoft/45 border border-emeraldMid/15 hover:border-goldPrime shadow-sm transition-all duration-300 group">
+                  <div class="flex items-center gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-goldPrime to-goldShimmer text-emeraldDeep flex items-center justify-center shrink-0 shadow-sm">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="text-sm sm:text-base font-extrabold text-emeraldDeep group-hover:text-emeraldMid transition-colors">Portal Tentor Pengajar</p>
+                      <p class="text-xs text-slate-500 mt-0.5">Presensi pertemuan & evaluasi materi</p>
+                    </div>
+                  </div>
+                  <div class="w-8 h-8 rounded-full bg-sageSoft/70 group-hover:bg-emeraldDeep group-hover:text-goldShimmer flex items-center justify-center text-emeraldDeep transition-all">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                  </div>
+                </a>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-emeraldMid/10 flex items-center justify-between text-[11px] text-slate-500 font-medium">
+                <span>Wilayah Layanan: Kota Pekanbaru</span>
+                <span class="text-emeraldMid font-bold">● Sistem Aktif</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM SECTION: Clean Ivory & Sage Editorial Cards -->
+    <section id="program" class="py-20 sm:py-28 bg-gradient-to-b from-ivory via-[#F2F6F3] to-sageSoft/55 relative">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div class="max-w-xl">
+            <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.2em] text-goldBronze">
+              <span class="w-6 h-[2px] bg-goldPrime"></span>
+              Program Akademik
+            </span>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-emeraldDeep tracking-tight">
+              Kurikulum Personal untuk <span class="text-emeraldMid">Setiap Tahap Belajar</span>
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-slate-600 max-w-md leading-relaxed">
+            Setiap siswa memiliki gaya belajar berbeda. Tentor kami menyusun ritme pendampingan yang sesuai kebutuhan anak di Pekanbaru.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Card SD -->
+          <div class="group rounded-3xl p-8 bg-emeraldDeep text-ivory border border-goldShimmer/35 shadow-2xl shadow-emeraldDeep/20 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-goldPrime/15 rounded-bl-full pointer-events-none"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <span class="whitespace-nowrap px-3.5 py-1.5 rounded-xl bg-goldPrime text-emeraldDeep font-extrabold text-xs tracking-wider">JENJANG SD</span>
+                <span class="text-xs font-semibold text-goldShimmer text-right">Calistung & Tematik</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-white">
+                Fondasi Dasar & Sekolah Dasar
+              </h3>
+              <p class="mt-3 text-sm text-emerald-100/80 leading-relaxed">
+                Membangun kebiasaan belajar yang menyenangkan sejak dini. Meliputi Calistung, Matematika dasar, IPA, Bahasa Inggris, hingga pendampingan PR & ulangan harian.
+              </p>
+            </div>
+            <div class="mt-7 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-goldShimmer">
+              <span>Metode Sabar & Interaktif</span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+
+          <!-- Card SMP -->
+          <div class="group rounded-3xl p-8 bg-emeraldDeep text-ivory border border-goldShimmer/35 shadow-2xl shadow-emeraldDeep/20 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-goldPrime/15 rounded-bl-full pointer-events-none"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <span class="whitespace-nowrap px-3.5 py-1.5 rounded-xl bg-goldPrime text-emeraldDeep font-extrabold text-xs tracking-wider">JENJANG SMP</span>
+                <span class="text-xs font-semibold text-goldShimmer text-right">Paling Diminati</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-white">
+                Penguatan Konsep Sekolah Menengah
+              </h3>
+              <p class="mt-3 text-sm text-emerald-100/80 leading-relaxed">
+                Pendalaman materi Matematika, IPA (Fisika & Biologi), serta Bahasa Inggris agar siswa percaya diri menghadapi asesmen sekolah dan menaikkan nilai rapor.
+              </p>
+            </div>
+            <div class="mt-7 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-goldShimmer">
+              <span>Latihan Soal Terstruktur</span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+
+          <!-- Card SMA -->
+          <div class="group rounded-3xl p-8 bg-emeraldDeep text-ivory border border-goldShimmer/35 shadow-2xl shadow-emeraldDeep/20 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-goldPrime/15 rounded-bl-full pointer-events-none"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <span class="whitespace-nowrap px-3.5 py-1.5 rounded-xl bg-goldPrime text-emeraldDeep font-extrabold text-xs tracking-wider">JENJANG SMA</span>
+                <span class="text-xs font-semibold text-goldShimmer text-right">IPA, IPS & Persiapan Ujian</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-white">
+                Intensif Akademik & Ujian Akhir
+              </h3>
+              <p class="mt-3 text-sm text-emerald-100/80 leading-relaxed">
+                Bimbingan fokus mata pelajaran Matematika, Fisika, Kimia, Biologi, Ekonomi, dan Bahasa Inggris, termasuk persiapan ujian semester maupun seleksi masuk kampus.
+              </p>
+            </div>
+            <div class="mt-7 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-goldShimmer">
+              <span>Tentor Kompeten di Bidangnya</span>
+              <span>&rarr;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO GRID KEUNGGULAN -->
+    <section id="keunggulan" class="py-20 sm:py-24 bg-ivory border-t border-emeraldMid/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-goldBronze">Mengapa Adifa Brilliant</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-emeraldDeep tracking-tight">
+            Kenyamanan Belajar di Rumah dengan <span class="text-emeraldMid">Standar Profesional</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <!-- Bento Box 1 (Wide) -->
+          <div class="md:col-span-7 rounded-3xl p-7 sm:p-8 bg-gradient-to-br from-sageSoft/70 to-white border border-emeraldMid/15 shadow-sm flex flex-col justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-emeraldDeep text-goldShimmer flex items-center justify-center mb-6 shadow-md">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-emeraldDeep">Tentor Datang Langsung ke Rumah di Pekanbaru</h3>
+              <p class="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                Orang tua tidak perlu repot mengantar-jemput di tengah padatnya lalu lintas. Anak belajar di lingkungan rumah yang aman dan terpantau langsung oleh keluarga.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bento Box 2 -->
+          <div class="md:col-span-5 rounded-3xl p-7 sm:p-8 bg-white border border-emeraldMid/15 shadow-sm flex flex-col justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-goldPrime/15 text-goldBronze border border-goldPrime/30 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-emeraldDeep">Laporan & Kuitansi Digital</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Setiap sesi pertemuan tercatat rapi di portal. Orang tua dapat mengecek ringkasan materi dan mengunduh bukti pembayaran kapan saja.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bento Box 3 -->
+          <div class="md:col-span-5 rounded-3xl p-7 sm:p-8 bg-white border border-emeraldMid/15 shadow-sm flex flex-col justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-sageSoft text-emeraldDeep flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-emeraldDeep">Jadwal Belajar Fleksibel</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Hari dan jam les disesuaikan dengan aktivitas sekolah maupun ekstrakurikuler putra-putri Anda.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bento Box 4 (Wide Dark Accent) -->
+          <div class="md:col-span-7 rounded-3xl p-7 sm:p-8 bg-gradient-to-r from-emeraldDeep to-emeraldRich text-ivory border border-goldShimmer/30 shadow-lg flex flex-col justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-white/10 text-goldShimmer flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-white">Pendampingan Eksklusif 1 Siswa 1 Tentor</h3>
+              <p class="mt-2.5 text-sm sm:text-base text-emerald-100/80 leading-relaxed">
+                Siswa bebas bertanya tanpa rasa malu. Materi langsung difokuskan pada bab yang belum dipahami anak sehingga peningkatan nilai terasa lebih cepat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section id="kontak" class="py-16 sm:py-24 px-4 sm:px-6 bg-ivory">
+      <div class="max-w-5xl mx-auto rounded-[2rem] bg-mesh-luxury bg-grid-pattern p-8 sm:p-14 text-center text-ivory relative overflow-hidden border border-goldShimmer/35 shadow-2xl">
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-goldPrime/20 border border-goldShimmer/40 text-goldShimmer text-xs font-bold tracking-wider uppercase mb-4">
+            Pendaftaran Siswa Baru
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Siap Dampingi Putra-Putri Anda Meraih <span class="text-goldShimmer">Hasil Terbaik?</span>
+          </h2>
+          <p class="mt-4 text-sm sm:text-base text-emerald-100/80 leading-relaxed">
+            Diskusikan kebutuhan mata pelajaran, jenjang kelas, dan jadwal yang diinginkan langsung bersama admin Adifa Brilliant Pekanbaru.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="https://wa.me/6282286370741?text=Halo%20Admin%20Adifa%20Brilliant%2C%20saya%20mau%20tanya%20biaya%20dan%20jadwal%20les%20privat%20di%20Pekanbaru."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-goldPrime to-goldShimmer hover:brightness-105 text-emeraldDeep font-extrabold text-sm sm:text-base shadow-xl shadow-black/30 transition-all">
+              Chat WhatsApp: 0822-8637-0741
+            </a>
+            <a href="login.html"
+               class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white border border-white/20 font-semibold text-sm sm:text-base backdrop-blur-sm transition-all">
+              Masuk Portal Akademik
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modern Minimalist Footer -->
+  <footer class="bg-emeraldDeep text-emerald-100/70 py-10 text-xs sm:text-sm border-t border-goldShimmer/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-extrabold tracking-wide text-ivory">ADIFA BRILLIANT</p>
+        <p class="mt-1 text-emerald-200/65">Bimbingan Belajar Privat SD, SMP, SMA • Pekanbaru, Riau</p>
+      </div>
+      <div class="text-center sm:text-right">
+        <p>WhatsApp Admin: <a href="https://wa.me/6282286370741" class="text-goldShimmer font-semibold hover:underline">0822-8637-0741</a></p>
+        <p class="mt-1 text-emerald-200/50">&copy; <span id="year"></span> Adifa Brilliant Pekanbaru. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
